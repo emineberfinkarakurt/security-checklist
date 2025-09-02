@@ -1,0 +1,13 @@
+﻿origin	https://github.com/emineberfinkarakurt/security-checklist.git (fetch)
+origin	https://github.com/emineberfinkarakurt/security-checklist.git (push)
+
+---
+
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+
+--- last 5 commits ---
+
+92d0b14 day6: evidence pack (pytest, scan, audit, git outputs)
+6958f53 day6: backward-compatible CheckResult + run_quick_scan; reports; all tests passing

@@ -1,0 +1,12 @@
+﻿origin	https://github.com/emineberfinkarakurt/security-checklist.git (fetch)
+origin	https://github.com/emineberfinkarakurt/security-checklist.git (push)
+
+---
+
+* main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/main
+
+--- son 5 commit ---
+
+6958f53 day6: backward-compatible CheckResult + run_quick_scan; reports; all tests passing
